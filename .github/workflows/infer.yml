@@ -1,0 +1,45 @@
+name: Infer
+
+on:
+  push:
+    branches:
+      - infer
+
+env:
+  project: Arpfershin
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v1
+
+      - name: Setup .NET Core
+        uses: actions/setup-dotnet@v1
+        with:
+          dotnet-version: 9.0.x
+
+      - name: Get the version
+        id: get-version
+        run: echo ::set-output name=VERSION::${GITHUB_REF#refs/tags/}
+
+      - name: Build backend
+        run: |
+          dotnet build -o __publish__/$project
+      - name: Run Infor#
+        uses: microsoft/infersharpaction@v1.5
+        id: runinfersharp
+        with:
+          binary-path: __publish__/${{ env.project }}
+
+      - name: Infer# analysis result
+        run: |
+          echo "${{ steps.runinfersharp.outputs.results }}"
+      - name: Archive artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: dist-without-markdown
+          path: |
+            infer-out/*.txt

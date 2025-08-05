@@ -1,0 +1,29 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{827E0CD3-B72D-47B6-A68D-7590B98EB39B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Arpfershin", "src\Arpfershin\Arpfershin.csproj", "{16B60A8E-B8D0-837F-A2DF-72D77F1C4D8E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{16B60A8E-B8D0-837F-A2DF-72D77F1C4D8E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{16B60A8E-B8D0-837F-A2DF-72D77F1C4D8E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{16B60A8E-B8D0-837F-A2DF-72D77F1C4D8E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{16B60A8E-B8D0-837F-A2DF-72D77F1C4D8E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{16B60A8E-B8D0-837F-A2DF-72D77F1C4D8E} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EF5614F8-15EF-4301-85E9-2E38BAFF710D}
+	EndGlobalSection
+EndGlobal
